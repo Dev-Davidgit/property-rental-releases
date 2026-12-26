@@ -2,7 +2,7 @@
   "version": "1.0.6",
   "build": 7,
   "apkUrl": "https://github.com/Dev-Davidgit/property-rental-releases/releases/download/v1.0.6/app-release.apk",
-  "changelog": "• التحديث من داخل التطبيق\\n• تثبيت توقيع التطبيق\\n• الأدوار والشقق التلقائية\\n• الوكلاء في الشريط السفلي\\n• تنظيم الداش بورد",
+  "changelog": "• التحديث من داخل التطبيق\n• تثبيت توقيع التطبيق\n• الأدوار والشقق التلقائية\n• الوكلاء في الشريط السفلي\n• تنظيم الداش بورد",
   "forceUpdate": false,
   "minBuild": 7
 }
