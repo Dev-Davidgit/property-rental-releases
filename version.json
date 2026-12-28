@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "build": 7,
-  "apkUrl": "https://github.com/Dev-Davidgit/property-rental-releases/releases/download/v1.0.6/app-release.apk",
-  "changelog": "• التحديث من داخل التطبيق\n• تثبيت توقيع التطبيق\n• الأدوار والشقق التلقائية\n• الوكلاء في الشريط السفلي\n• تنظيم الداش بورد",
+  "version": "1.0.7",
+  "build": 8,
+  "apkUrl": "https://github.com/Dev-Davidgit/property-rental-releases/releases/download/v1.0.7/app-release.apk",
+  "changelog": "• إسناد عمارة إجباري عند إنشاء الوكيل\n• الوكيل موظف براتب\n• PDF عربي منظم\n• إعدادات الطباعة للترويسة والتذييل\n• إصلاح عزل البيانات بين الحسابات عند تبديل الدخول",
   "forceUpdate": false,
   "minBuild": 7
 }
